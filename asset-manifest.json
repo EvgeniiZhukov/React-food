@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-food/static/css/main.48faed82.css",
+    "main.js": "/React-food/static/js/main.45c06376.js",
+    "index.html": "/React-food/index.html",
+    "main.48faed82.css.map": "/React-food/static/css/main.48faed82.css.map",
+    "main.45c06376.js.map": "/React-food/static/js/main.45c06376.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.48faed82.css",
+    "static/js/main.45c06376.js"
+  ]
+}
